@@ -1,0 +1,27 @@
+{
+  "srm": {
+    "n_free_delivery": 21098,
+    "n_control": 20902,
+    "share_free_delivery_pct": 50.233333333333334,
+    "expected_each": 21000.0,
+    "chi2": 0.9146666666666666,
+    "p_value": 0.33887923920748797,
+    "srm_flag_p_lt_001": false
+  },
+  "decay": {
+    "intercept_pct": 34.206955735772794,
+    "slope_pct_per_week": -4.25794797681422,
+    "slope_se": 0.8297260657506611,
+    "slope_p_value": 0.0021533145059901885,
+    "r_squared": 0.8144418279260739,
+    "w1_lift_pct": 36.57346687929706,
+    "w8_lift_pct": -0.028863976438563074,
+    "w1_w2_avg_lift_pct": 31.880824165644018,
+    "w7_w8_avg_lift_pct": 3.7189928203014007,
+    "ord_w12_lift_pct": 31.895009905407175,
+    "ord_w78_lift_pct": 3.6650202281824664,
+    "ord_w78_p_value": 0.22870265352732688,
+    "cm_w12_diff_per_user": -1.9444161817047823,
+    "cm_w78_diff_per_user": -4.001214221941469
+  }
+}
